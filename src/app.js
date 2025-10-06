@@ -20,7 +20,6 @@ window.onload = function () {
 
     return `${rWho} ${rAction} ${rWhat} ${rWhen}.`
   }
-  // document.getElementById('excuse').innerHTML = generador();
   
   document.getElementById('buttonExcuse').onclick = function(){
     document.getElementById('excuse').innerHTML = generador()
